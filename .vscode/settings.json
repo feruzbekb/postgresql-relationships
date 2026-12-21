@@ -6,7 +6,7 @@
             "server": "localhost",
             "port": 5433,
             "driver": "PostgreSQL",
-            "name": "crete table",
+            "name": "create",
             "database": "ns_shop_db",
             "username": "postgres"
         }
