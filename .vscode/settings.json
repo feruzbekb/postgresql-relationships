@@ -4,11 +4,11 @@
             "ssh": "Disabled",
             "previewLimit": 50,
             "server": "localhost",
-            "port": 5432,
+            "port": 5433,
             "driver": "PostgreSQL",
-            "name": "create tables",
+            "name": "crete table",
             "database": "ns_shop_db",
-            "username": "djumanov"
+            "username": "postgres"
         }
     ]
 }
